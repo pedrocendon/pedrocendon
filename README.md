@@ -1,3 +1,5 @@
+**English** · [Português (BR)](https://github.com/pedrocendon/pedrocendon/blob/main/README.pt-BR.md)
+
 # Pedro Cendon · UI/UX Designer & Frontend Developer
 
 I design websites and dashboards in Figma and build responsive frontends. I’m based in Belo Horizonte, Brazil, and available for remote freelance projects worldwide.
